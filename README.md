@@ -14,43 +14,17 @@ Sebuah aplikasi mobile yang dirancang khusus untuk debt collector dalam mengelol
 - **Dark Theme** - Tema gelap dengan warna merah intimidatif
 
 ## 📱 **SCREENSHOT**
-
-### Login System
-<img src="https://github.com/DzakyAlfikri/H1D023035_TUGAS6/blob/main/screenshots/login_screen.png" width="300" alt="Login Screen">
-
-*Halaman login dengan tema dark dan input Boss Name & Kode Wilayah*
-
-### Dashboard & Navigation
-<img src="https://github.com/DzakyAlfikri/H1D023035_TUGAS6/blob/main/screenshots/dashboard_empty.png" width="300" alt="Dashboard Empty"> <img src="https://github.com/DzakyAlfikri/H1D023035_TUGAS6/blob/main/screenshots/dashboard_with_data.png" width="300" alt="Dashboard With Data">
-
-*Dashboard menampilkan total utang (kosong vs ada data) dengan auto-refresh*
-
-<img src="https://github.com/DzakyAlfikri/H1D023035_TUGAS6/blob/main/screenshots/side_menu.png" width="300" alt="Side Menu">
-
-*Navigation drawer dengan tema intimidatif dan info operator*
-
-### Target List Management
-<img src="https://github.com/DzakyAlfikri/H1D023035_TUGAS6/blob/main/screenshots/target_list_empty.png" width="300" alt="Target List Empty"> <img src="https://github.com/DzakyAlfikri/H1D023035_TUGAS6/blob/main/screenshots/target_list_with_data.png" width="300" alt="Target List With Data">
-
-*Target List kosong vs ada data dengan ExpansionTile*
-
-<img src="https://github.com/DzakyAlfikri/H1D023035_TUGAS6/blob/main/screenshots/add_target_dialog.png" width="300" alt="Add Target Dialog">
-
-*Dialog tambah target dengan validasi input*
-
-### Blacklist System
-<img src="https://github.com/DzakyAlfikri/H1D023035_TUGAS6/blob/main/screenshots/blacklist_empty.png" width="300" alt="Blacklist Empty"> <img src="https://github.com/DzakyAlfikri/H1D023035_TUGAS6/blob/main/screenshots/blacklist_with_data.png" width="300" alt="Blacklist With Data">
-
-*Blacklist kosong vs ada data*
-
-<img src="https://github.com/DzakyAlfikri/H1D023035_TUGAS6/blob/main/screenshots/add_blacklist_dialog.png" width="300" alt="Add Blacklist Dialog">
-
-*Dialog tambah ke blacklist dengan alasan*
-
-### About Page
-<img src="https://github.com/DzakyAlfikri/H1D023035_TUGAS6/blob/main/screenshots/about_page.png" width="300" alt="About Page">
-
-*Halaman about dengan informasi aplikasi lengkap*
+![Login](log.png)
+![Home](home.png)
+![List](list.png)
+![llist form](lifo.png)
+![Target List](tarlis.png)
+![home update](dasup.png)
+![blacklist](bl.png)
+![bl form](tbl.png)
+![bl list](bll.png)
+![sidebar](side.png)
+![about](image.png)
 
 ##  **STRUKTUR KODE**
 
